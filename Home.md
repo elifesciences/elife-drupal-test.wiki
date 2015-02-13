@@ -27,7 +27,7 @@ Create a feature branch in git for this work and publish it to your repo. Submit
 Create a new feature branch from the master branch with the purpose of creating an editor role. The editor role behaviour has been describe in a couple of behat tests.
 
 ```yaml
-# home.feature
+# sites/all/tests/behat/features/home.feature
   @api
   Scenario Outline: View the homepage while logged in
     Given I am logged in as a user with the "<role>" role
@@ -42,7 +42,7 @@ Create a new feature branch from the master branch with the purpose of creating 
       | editor |
 
 
-# editor.feature
+# sites/all/tests/behat/features/editor.feature
 @editor
 Feature: Editor role
   In order to inform users of the latest news about the conference
@@ -59,3 +59,4 @@ Feature: Editor role
 ```
 
 Prepare a pull request to a specific branch on the elifesciences repository meeting these acceptance criteria.
+
