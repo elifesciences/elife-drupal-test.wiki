@@ -70,7 +70,7 @@ An example of a query is: http://api.elifesciences.org/v2/articles/10.7554/eLife
 
 Create a module that meets the acceptance criteria:
 
-```
+```yaml
 # sites/all/tests/behat/features/resources.feature
 @resources
 Feature: Resources
