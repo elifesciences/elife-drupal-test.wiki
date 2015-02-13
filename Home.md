@@ -94,3 +94,5 @@ Feature: Resources
 ```
 
 See: https://travis-ci.org/elifesciences/elife-drupal-test/builds/50620520
+
+Prepare a pull request to a specific branch on the elifesciences repository meeting these acceptance criteria.
