@@ -60,7 +60,7 @@ Feature: Editor role
 
 Prepare a pull request to a specific branch on the elifesciences repository meeting these acceptance criteria.
 
-# Step 6. Create resources API feature - Behat
+## Step 6. Create resources API feature - Behat
 
 eLife has a publicly accessible resources API: http://api.elifesciences.org/v2
 
@@ -88,4 +88,3 @@ Feature: Resources
       | content/10.7554/eLife.03058 |
 
 ```
-
