@@ -70,7 +70,7 @@ eLife has a publicly accessible resources API: http://api.elifesciences.org/v2
 
 The documentation is available here: http://api.elifesciences.org/docs/#!/v2
 
-An example of a query is: http://api.elifesciences.org/v2/articles/10.7554/eLife.00471/pdf
+An example of a query is: http://api.elifesciences.org/v2/articles/10.7554/eLife.00471/pdf?format=json
 
 Create a module that meets the acceptance criteria:
 
