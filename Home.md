@@ -1,4 +1,4 @@
-# Step 1. Setup site locally
+## Step 1. Setup site locally
 
 Clone the repository and install the site locally using the elife_kickstart profile. If you're confident using drush you can use the following drush command:
 
@@ -8,21 +8,21 @@ drush si elife_kickstart --sites-subdir=default --db-url=mysql://root:root@127.0
 
 You will of course need to change the database connection string to match the credentials for the local database you have setup for this test site.
 
-# Step 2. Familiarise yourself with the setup
+## Step 2. Familiarise yourself with the setup
 
 A distribution has been setup enabling a number of modules and setting some configuration. Ask questions.
 
-# Step 3. Set up a fork of the git repo.
+## Step 3. Set up a fork of the git repo.
 
 Fork the project on github to your personal account. Setup your forked repo as an additional remote server locally.
 
-# Step 4. Download a favourite module or theme
+## Step 4. Download a favourite module or theme
 
 Download a favourite module or theme. Rather than simply enabling it in the UI, ensure the module/theme will be enabled if the site is re-installed.
 
 Create a feature branch in git for this work and publish it to your repo. Submit a pull request to a specific branch on the elifesciences repository.
 
-# Step 5. Create an editor role - Behat
+## Step 5. Create an editor role - Behat
 
 Create a new feature branch from the master branch with the purpose of creating an editor role. The editor role behaviour has been describe in a couple of behat tests.
 
