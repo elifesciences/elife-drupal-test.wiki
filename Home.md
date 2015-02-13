@@ -60,3 +60,32 @@ Feature: Editor role
 
 Prepare a pull request to a specific branch on the elifesciences repository meeting these acceptance criteria.
 
+# Step 6. Create resources API feature - Behat
+
+eLife has a publicly accessible resources API: http://api.elifesciences.org/v2
+
+The documentation is available here: http://api.elifesciences.org/docs/#!/v2
+
+An example of a query is: http://api.elifesciences.org/v2/articles/10.7554/eLife.00471/pdf
+
+Create a module that meets the acceptance criteria:
+
+```
+# sites/all/tests/behat/features/resources.feature
+@resources
+Feature: Resources
+  So that I can read an article while I am away from my computer
+  As an website user
+  I want to be able to able to print out resource material
+
+  Scenario Outline: I should see a link to the Article PDF on the article page
+    Given I am on "<url>"
+    Then I should see the link "Article PDF"
+
+    Examples:
+      | url |
+      | content/10.7554/eLife.00471 |
+      | content/10.7554/eLife.03058 |
+
+```
+
