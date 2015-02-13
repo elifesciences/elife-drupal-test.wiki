@@ -24,7 +24,7 @@ Create a feature branch in git for this work and publish it to your repo. Submit
 
 ### Step 5. Create an editor role - Behat
 
-Create a new feature branch from the master branch with the purpose of creating an editor role. The editor role behaviour has been describe in a couple of behat tests.
+Create a new feature branch from the master branch with the purpose of creating an editor role. The editor role behaviour has been described in a couple of behat tests.
 
 ```yaml
 # sites/all/tests/behat/features/home.feature
@@ -63,6 +63,8 @@ See: https://travis-ci.org/elifesciences/elife-drupal-test/builds/50620520
 Prepare a pull request to a specific branch on the elifesciences repository meeting these acceptance criteria.
 
 ### Step 6. Create resources API feature - Behat
+
+Create a new feature branch from the master branch with the purpose of implementing the resources API feature.
 
 eLife has a publicly accessible resources API: http://api.elifesciences.org/v2
 
